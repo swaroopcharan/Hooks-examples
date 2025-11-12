@@ -1,0 +1,81 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  color: #222;
+  border-bottom: 1px solid #ccc;
+}
+
+.dark-mode nav {
+  background-color: #1a1a1a;
+  color: #eee;
+  border-bottom: 1px solid #333;
+}
+
+nav h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+nav button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+nav button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark-mode nav button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 700px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.dark-mode .card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.85rem;
+  border-top: 1px solid #ccc;
+  color: #555;
+}
+
+.dark-mode footer {
+  border-top: 1px solid #333;
+  color: #aaa;
+}
